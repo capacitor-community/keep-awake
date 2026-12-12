@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [9.0.0](https://github.com/capacitor-community/keep-awake/compare/v8.0.1...v9.0.0) (2026-12-12)
+
+
+### ⚠ BREAKING CHANGES
+
+* update to Capacitor 9 ([#92](https://github.com/capacitor-community/keep-awake/issues/92))
+
+### Features
+
+* update to Capacitor 9 ([#92](https://github.com/capacitor-community/keep-awake/issues/92)) ([78a7d36](https://github.com/capacitor-community/keep-awake/commit/78a7d36fe8abdf43d9ced05d5508a8a934eb79da))
+
 ## [8.0.1](https://github.com/capacitor-community/keep-awake/compare/v8.0.0...v8.0.1) (2026-04-16)
 
 
